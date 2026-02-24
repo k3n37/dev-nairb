@@ -1,20 +1,55 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Dev Nairb Portfolio
 
-# Run and deploy your AI Studio app
+Personal portfolio application focused on systems engineering domains and flagship projects.
 
-This contains everything you need to run your app locally.
+## Stack
 
-View your app in AI Studio: https://ai.studio/apps/4c625afa-7982-4773-b100-4bed32557370
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+Prerequisites:
+- Node.js 18+
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+```
+2. Create local environment file:
+```bash
+cp .env.example .env.local
+```
+3. Start development server:
+```bash
+npm run dev
+```
+4. Open:
+`http://localhost:3000`
+
+## Scripts
+
+- `npm run dev`: Start local dev server on port 3000
+- `npm run build`: Production build
+- `npm run preview`: Preview production build
+- `npm run lint`: TypeScript type check
+- `npm run clean`: Remove build output
+
+## Project Structure
+
+- `src/App.tsx`: Main UI composition and sections
+- `src/constants.ts`: Domain/project content model
+- `src/index.css`: Design system and global styles
+- `src/lib/utils.ts`: Shared utilities
+
+## Deployment
+
+Build artifact:
+```bash
+npm run build
+```
+
+Then deploy the generated `dist/` folder to your preferred static hosting provider.
